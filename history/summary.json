@@ -6,12 +6,12 @@
     "slug": "media-wiki",
     "status": "down",
     "uptime": "96.34%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "94.93%",
-    "uptimeMonth": "93.31%",
-    "uptimeYear": "78.72%",
+    "uptimeDay": "85.63%",
+    "uptimeWeek": "92.88%",
+    "uptimeMonth": "92.83%",
+    "uptimeYear": "78.68%",
     "time": 978,
-    "timeDay": 428,
+    "timeDay": 32,
     "timeWeek": 790,
     "timeMonth": 2260,
     "timeYear": 737,
@@ -149,7 +149,7 @@
       "2026-11-26": 416,
       "2026-11-27": 462,
       "2026-11-29": 511,
-      "2026-12-06": 0
+      "2026-12-06": 207
     }
   },
   {
@@ -164,7 +164,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 114,
-    "timeDay": 78,
+    "timeDay": 27,
     "timeWeek": 123,
     "timeMonth": 126,
     "timeYear": 112,
@@ -176,13 +176,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/static.lakeus.xyz.ico",
     "slug": "static",
     "status": "down",
-    "uptime": "94.76%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "94.93%",
+    "uptime": "94.75%",
+    "uptimeDay": "85.63%",
+    "uptimeWeek": "92.88%",
     "uptimeMonth": "82.97%",
-    "uptimeYear": "77.42%",
+    "uptimeYear": "77.38%",
     "time": 633,
-    "timeDay": 398,
+    "timeDay": 30,
     "timeWeek": 644,
     "timeMonth": 2062,
     "timeYear": 536,
@@ -301,7 +301,7 @@
       "2026-11-26": 416,
       "2026-11-27": 462,
       "2026-11-29": 510,
-      "2026-12-06": 0
+      "2026-12-06": 207
     }
   },
   {
@@ -316,7 +316,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 131,
-    "timeDay": 235,
+    "timeDay": 44,
     "timeWeek": 146,
     "timeMonth": 120,
     "timeYear": 126,
