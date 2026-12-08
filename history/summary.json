@@ -4,16 +4,16 @@
     "url": "https://lakeus.xyz/api.php?action=query&meta=siteinfo&format=json",
     "icon": "https://icons.duckduckgo.com/ip3/lakeus.xyz.ico",
     "slug": "media-wiki",
-    "status": "down",
-    "uptime": "96.32%",
-    "uptimeDay": "94.15%",
-    "uptimeWeek": "91.63%",
-    "uptimeMonth": "91.38%",
-    "uptimeYear": "78.56%",
+    "status": "up",
+    "uptime": "96.30%",
+    "uptimeDay": "46.28%",
+    "uptimeWeek": "83.96%",
+    "uptimeMonth": "89.61%",
+    "uptimeYear": "78.41%",
     "time": 976,
-    "timeDay": 690,
-    "timeWeek": 779,
-    "timeMonth": 2200,
+    "timeDay": 540,
+    "timeWeek": 797,
+    "timeMonth": 2221,
     "timeYear": 735,
     "dailyMinutesDown": {
       "2025-12-09": 24,
@@ -150,7 +150,8 @@
       "2026-11-27": 462,
       "2026-11-29": 511,
       "2026-12-06": 844,
-      "2026-12-07": 0
+      "2026-12-08": 310,
+      "2026-12-07": 463
     }
   },
   {
@@ -165,9 +166,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 114,
-    "timeDay": 30,
+    "timeDay": 0,
     "timeWeek": 91,
-    "timeMonth": 126,
+    "timeMonth": 125,
     "timeYear": 112,
     "dailyMinutesDown": {}
   },
@@ -176,16 +177,16 @@
     "url": "https://static.lakeus.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/static.lakeus.xyz.ico",
     "slug": "static",
-    "status": "down",
-    "uptime": "94.74%",
-    "uptimeDay": "94.17%",
-    "uptimeWeek": "91.63%",
+    "status": "up",
+    "uptime": "94.71%",
+    "uptimeDay": "46.29%",
+    "uptimeWeek": "83.96%",
     "uptimeMonth": "86.07%",
-    "uptimeYear": "77.26%",
+    "uptimeYear": "77.11%",
     "time": 632,
-    "timeDay": 558,
-    "timeWeek": 634,
-    "timeMonth": 2003,
+    "timeDay": 451,
+    "timeWeek": 649,
+    "timeMonth": 2019,
     "timeYear": 535,
     "dailyMinutesDown": {
       "2026-01-24": 948,
@@ -303,7 +304,8 @@
       "2026-11-27": 462,
       "2026-11-29": 510,
       "2026-12-06": 843,
-      "2026-12-07": 0
+      "2026-12-08": 310,
+      "2026-12-07": 463
     }
   },
   {
@@ -318,9 +320,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 131,
-    "timeDay": 103,
+    "timeDay": 0,
     "timeWeek": 142,
-    "timeMonth": 122,
+    "timeMonth": 120,
     "timeYear": 126,
     "dailyMinutesDown": {}
   }
