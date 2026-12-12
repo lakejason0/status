@@ -1,7 +1,7 @@
 url: https://lakeus.xyz/api.php?action=query&meta=siteinfo&format=json
 status: up
 code: 200
-responseTime: 793
-lastUpdated: 2026-12-11T11:51:30.770Z
+responseTime: 397
+lastUpdated: 2026-12-12T12:01:03.848Z
 startTime: 2021-01-17T03:38:07.000Z
 generator: Upptime <https://github.com/upptime/upptime>
