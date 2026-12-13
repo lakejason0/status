@@ -4,17 +4,17 @@
     "url": "https://lakeus.xyz/api.php?action=query&meta=siteinfo&format=json",
     "icon": "https://icons.duckduckgo.com/ip3/lakeus.xyz.ico",
     "slug": "media-wiki",
-    "status": "down",
-    "uptime": "96.31%",
-    "uptimeDay": "99.98%",
+    "status": "up",
+    "uptime": "96.30%",
+    "uptimeDay": "92.16%",
     "uptimeWeek": "86.54%",
-    "uptimeMonth": "89.61%",
-    "uptimeYear": "78.42%",
-    "time": 928,
-    "timeDay": 210,
-    "timeWeek": 669,
-    "timeMonth": 2176,
-    "timeYear": 711,
+    "uptimeMonth": "89.36%",
+    "uptimeYear": "78.39%",
+    "time": 930,
+    "timeDay": 754,
+    "timeWeek": 776,
+    "timeMonth": 2168,
+    "timeYear": 713,
     "dailyMinutesDown": {
       "2025-12-15": 96,
       "2025-12-16": 110,
@@ -151,7 +151,7 @@
       "2026-12-06": 844,
       "2026-12-08": 310,
       "2026-12-07": 463,
-      "2026-12-13": 0
+      "2026-12-13": 113
     }
   },
   {
@@ -166,9 +166,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 115,
-    "timeDay": 98,
-    "timeWeek": 134,
-    "timeMonth": 137,
+    "timeDay": 183,
+    "timeWeek": 153,
+    "timeMonth": 142,
     "timeYear": 113,
     "dailyMinutesDown": {}
   },
@@ -177,17 +177,17 @@
     "url": "https://static.lakeus.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/static.lakeus.xyz.ico",
     "slug": "static",
-    "status": "down",
-    "uptime": "94.73%",
-    "uptimeDay": "99.98%",
+    "status": "up",
+    "uptime": "94.72%",
+    "uptimeDay": "92.17%",
     "uptimeWeek": "86.55%",
-    "uptimeMonth": "89.62%",
-    "uptimeYear": "77.11%",
+    "uptimeMonth": "89.36%",
+    "uptimeYear": "77.09%",
     "time": 629,
-    "timeDay": 323,
-    "timeWeek": 587,
-    "timeMonth": 2038,
-    "timeYear": 533,
+    "timeDay": 486,
+    "timeWeek": 608,
+    "timeMonth": 2009,
+    "timeYear": 534,
     "dailyMinutesDown": {
       "2026-01-24": 948,
       "2026-01-23": 363,
@@ -306,7 +306,7 @@
       "2026-12-06": 843,
       "2026-12-08": 310,
       "2026-12-07": 463,
-      "2026-12-13": 0
+      "2026-12-13": 113
     }
   },
   {
@@ -321,9 +321,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 132,
-    "timeDay": 142,
-    "timeWeek": 146,
-    "timeMonth": 128,
+    "timeDay": 148,
+    "timeWeek": 147,
+    "timeMonth": 129,
     "timeYear": 126,
     "dailyMinutesDown": {}
   }
