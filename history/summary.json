@@ -4,16 +4,16 @@
     "url": "https://lakeus.xyz/api.php?action=query&meta=siteinfo&format=json",
     "icon": "https://icons.duckduckgo.com/ip3/lakeus.xyz.ico",
     "slug": "media-wiki",
-    "status": "down",
-    "uptime": "96.31%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "91.20%",
-    "uptimeMonth": "90.82%",
+    "status": "up",
+    "uptime": "96.30%",
+    "uptimeDay": "97.34%",
+    "uptimeWeek": "90.83%",
+    "uptimeMonth": "90.74%",
     "uptimeYear": "78.39%",
     "time": 927,
-    "timeDay": 25,
-    "timeWeek": 661,
-    "timeMonth": 1260,
+    "timeDay": 254,
+    "timeWeek": 645,
+    "timeMonth": 1241,
     "timeYear": 711,
     "dailyMinutesDown": {
       "2025-12-15": 96,
@@ -152,7 +152,7 @@
       "2026-12-08": 310,
       "2026-12-07": 463,
       "2026-12-13": 113,
-      "2026-12-14": 0
+      "2026-12-14": 38
     }
   },
   {
@@ -178,16 +178,16 @@
     "url": "https://static.lakeus.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/static.lakeus.xyz.ico",
     "slug": "static",
-    "status": "down",
+    "status": "up",
     "uptime": "94.72%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "91.21%",
-    "uptimeMonth": "90.83%",
-    "uptimeYear": "77.09%",
+    "uptimeDay": "97.35%",
+    "uptimeWeek": "90.83%",
+    "uptimeMonth": "90.74%",
+    "uptimeYear": "77.08%",
     "time": 628,
-    "timeDay": 26,
-    "timeWeek": 516,
-    "timeMonth": 1117,
+    "timeDay": 345,
+    "timeWeek": 530,
+    "timeMonth": 1106,
     "timeYear": 532,
     "dailyMinutesDown": {
       "2026-01-24": 948,
@@ -308,7 +308,7 @@
       "2026-12-08": 310,
       "2026-12-07": 463,
       "2026-12-13": 113,
-      "2026-12-14": 0
+      "2026-12-14": 38
     }
   },
   {
