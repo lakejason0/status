@@ -6,14 +6,14 @@
     "slug": "media-wiki",
     "status": "down",
     "uptime": "96.33%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "95.74%",
-    "uptimeMonth": "93.95%",
-    "uptimeYear": "78.35%",
+    "uptimeDay": "88.54%",
+    "uptimeWeek": "94.10%",
+    "uptimeMonth": "93.57%",
+    "uptimeYear": "78.31%",
     "time": 893,
-    "timeDay": 544,
+    "timeDay": 29,
     "timeWeek": 726,
-    "timeMonth": 748,
+    "timeMonth": 745,
     "timeYear": 607,
     "dailyMinutesDown": {
       "2026-01-08": 34,
@@ -150,7 +150,7 @@
       "2026-12-14": 38,
       "2026-12-16": 453,
       "2026-12-27": 429,
-      "2026-12-30": 0
+      "2026-12-30": 165
     }
   },
   {
@@ -165,9 +165,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 115,
-    "timeDay": 61,
+    "timeDay": 26,
     "timeWeek": 131,
-    "timeMonth": 131,
+    "timeMonth": 127,
     "timeYear": 114,
     "dailyMinutesDown": {}
   },
@@ -178,12 +178,12 @@
     "slug": "static",
     "status": "down",
     "uptime": "94.73%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "95.74%",
-    "uptimeMonth": "93.95%",
-    "uptimeYear": "76.91%",
+    "uptimeDay": "88.55%",
+    "uptimeWeek": "94.11%",
+    "uptimeMonth": "93.57%",
+    "uptimeYear": "76.88%",
     "time": 622,
-    "timeDay": 434,
+    "timeDay": 36,
     "timeWeek": 615,
     "timeMonth": 624,
     "timeYear": 528,
@@ -309,7 +309,7 @@
       "2026-12-14": 38,
       "2026-12-16": 453,
       "2026-12-27": 429,
-      "2026-12-30": 0
+      "2026-12-30": 165
     }
   },
   {
@@ -324,7 +324,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 128,
-    "timeDay": 67,
+    "timeDay": 57,
     "timeWeek": 90,
     "timeMonth": 129,
     "timeYear": 122,
